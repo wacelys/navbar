@@ -1,9 +1,12 @@
 import './App.css'
 import { Content } from './components'
+import Navbar from './components/NavBar/Index'
 
 function App() {
   return (
-    <Content />
+    <div className='flex flex-col w-screen h-screen'>
+      <Navbar  />
+    </div>
   )
 }
 
